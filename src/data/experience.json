@@ -26,10 +26,10 @@
     "isCurrent": false,
     "description": "AI 상담 서비스의 앱·웹뷰와 스트리밍 인터페이스, 공통 개발 도구를 개발했습니다.",
     "highlights": [
-      "Electron 상담 어드바이저 앱 — 상담 중 여러 창에 앱이 가려지는 문제를 웹↔앱 IPC로 창을 제어하는 기능으로 해결하고, 중복 실행을 단일 인스턴스로 제한",
+      "Electron 상담 어드바이저 앱 — 웹에서 다운로드를 누를 때 이미 설치돼 있으면 딥링크로 앱을 실행하고, 중복 실행을 단일 인스턴스로 제한",
       "AI 스트리밍 SDK(a2kit) — 백엔드 커스텀 스트림 파싱 레이어와 제네릭 메시지 타입을 설계·구현하고, 표준 훅 인터페이스 뒤로 백엔드 고유 프로토콜을 숨김",
       "OpenAPI 코드젠 — 스펙 변경을 전 앱에 자동 반영하고 생성 모델과 앱 도메인 모델의 경계를 분리",
-      "Mock 개발 환경 — bun 기반 STOMP Mock 서버와 MSW 기반 Mock DevTool로 팀 전체의 백엔드 독립 개발·QA 지원",
+      "Mock 개발 환경 — WebSocket은 bun 기반 STOMP Mock 서버(당시 MSW 미지원)로, REST API는 MSW 기반 GUI로 목 응답을 런타임에 제어해 팀 전체의 백엔드 독립 개발·QA 지원",
       "FSD 아키텍처로 운영 중인 서비스를 페이지 단위로 점진 전환"
     ],
     "tech": ["React", "Next.js", "TypeScript", "Electron", "Turborepo", "pnpm", "bun", "MSW", "OpenAPI", "STOMP", "WebSocket", "SSE"]

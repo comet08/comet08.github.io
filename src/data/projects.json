@@ -35,8 +35,8 @@
         "result": "사내 에이전트 SDK(a2kit) 설계 기여"
       },
       {
-        "title": "Mock DevTool 직접 구축",
-        "description": "1세대 자체 DevTool 구축 후 MSW 기반 2세대로 재설계. 핸들러를 LocalStorage에 저장해 런타임에 mock 응답을 켜고 끄도록 개선.",
+        "title": "Mock 개발 환경 직접 구축",
+        "description": "당시 MSW가 WebSocket 목을 제대로 지원하지 않아 WebSocket은 bun 기반 STOMP Mock 서버를 제안해 별도로 구축하고, REST API는 MSW 기반 GUI(Mock DevTool)로 런타임에 목 응답을 제어.",
         "result": "팀 전체가 백엔드 없이 개발·QA 가능"
       },
       {
@@ -45,16 +45,16 @@
         "result": "스펙 변경을 전 앱에 자동 반영하고 수동 타입 관리 오류를 줄임"
       },
       {
-        "title": "스트리밍 렌더 안정화 + 실시간 정합성",
-        "description": "토큰 단위 스트리밍 중 마크다운 렌더 깨짐을 스트리밍 친화 렌더러로 해결. STOMP 구독 생명주기 안정화로 실시간 데이터 누락 방지.",
-        "result": "렌더 깨짐과 검색 무한 대기 문제를 해결하고 실시간 데이터 누락을 방지"
+        "title": "실시간 정합성",
+        "description": "STOMP 구독 생명주기 안정화로 실시간 데이터 누락 방지.",
+        "result": "검색 무한 대기 문제를 해결하고 실시간 데이터 누락을 방지"
       }
     ]
   },
   {
     "slug": "nerget",
     "title": "Nerget (LG U+) — 앱·웹 클라이언트",
-    "description": "통신 상품 가입·개통·관리 서비스. RN 앱·Next.js 웹·웹뷰 모노레포로 개발. 화면보다 번들 최적화·공유 구조 설계·고위험 플로우 안정성에 집중.",
+    "description": "통신 상품 가입·개통·관리 서비스. RN 앱·Next.js 웹·웹뷰 모노레포로 개발. 화면보다 번들 최적화와 공유 구조 설계에 집중.",
     "images": [
       "https://cdn.litt.ly/images/Mcv7t1AtHLRby95qIAj7WnhhRTOYHxFP?s=1200x630&m=inside",
       "https://mblogthumb-phinf.pstatic.net/MjAyNDA5MDFfOCAg/MDAxNzI1MTkxOTU0MzMz.gplV_QHjbrrS2JPhFahb_nXblgPQo_1zxR46PBv5CPog.ntBYQtBsPJfpG6dWAWiBzntmPfykPSu9JObeihZD3lQg.JPEG/output_3525324202.jpg?type=w800"
